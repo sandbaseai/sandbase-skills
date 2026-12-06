@@ -31,7 +31,7 @@ npx skills add sandbaseai/sandbase-skills --skill multi-source-search --agent co
 ### 为同一个 Agent 增加 SandBase MCP 工具
 
 Skill 提供可复用的工作流指令；[SandBase CLI](https://github.com/sandbaseai/cli)
-则为 Agent 增加 6 个 MCP 工具，用于发现和运行 2,000+ 模型与 API。连接 25 个
+则为 Agent 增加 6 个 MCP 工具，用于发现和运行 2,900+ 模型与 API。连接 25 个
 受支持客户端目标中的任意一个，即可在同一个 Agent 中组合使用 Skill 和 MCP 工具：
 
 ```bash

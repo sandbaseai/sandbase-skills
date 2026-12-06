@@ -16,7 +16,7 @@ Have a repeatable workflow that is missing? [Request a Skill](https://github.com
 
 **245 installable Agent Skills** for research, social intelligence, marketing, media generation, software engineering, data science, and business workflows. Install into any compatible agent (DeepSeek Harness, Claude Code, Codex, Cursor, Gemini CLI) and start working immediately. The flagship research Skill works with host-provided search tools; connect SandBase when you want broader provider coverage.
 
-SandBase also exposes [2,000+ models and APIs](https://www.sandbase.ai/docs/store/),
+SandBase also exposes [2,900+ models and APIs](https://www.sandbase.ai/docs/store/),
 including a unified surface for [LLM, image, and video generation](https://blog.sandbase.ai/unified-ai-api-llm-image-video-2026/).
 Skills define the workflow; the SandBase API or MCP bridge supplies optional model,
 media, search, social, and data capabilities when a workflow needs them.
@@ -116,7 +116,7 @@ validator. Its generated Skill copy is checked against the canonical source in C
 ### Add SandBase MCP tools to the same agent
 
 Skills provide repeatable instructions; [SandBase CLI](https://github.com/sandbaseai/cli)
-adds six MCP tools for discovering and running 2,000+ models and APIs. Connect one of
+adds six MCP tools for discovering and running 2,900+ models and APIs. Connect one of
 the 25 supported client targets, then use these Skills and MCP tools in the same agent:
 
 ```bash
@@ -566,7 +566,7 @@ User Question → Agent reads SKILL.md → Uses host tools and/or SandBase → V
 ## SandBase Ecosystem
 
 - [SandBase CLI](https://github.com/sandbaseai/cli) — connect Codex, Claude Code,
-  Cursor, Gemini CLI, and other MCP clients to 2,000+ AI models and APIs with one
+  Cursor, Gemini CLI, and other MCP clients to 2,900+ AI models and APIs with one
   onboarding command.
 - [SandBase Harness](https://github.com/sandbaseai/sandbase-harness) — run
   persistent agent sessions with sandboxed tools, resumable streams, artifacts,
